@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lynxe Wiki | Diseño de Navegación</title>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@700&family=Oxygen:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --azul-noche: #1F2937;
+            --rojo-uvm: #D32F2F;
+            --fondo: #FAF8F5;
+            --blanco: #FFFFFF;
+        }
+
+        body { background-color: var(--fondo); color: var(--azul-noche); font-family: 'Roboto', sans-serif; margin: 0; padding: 0; }
+
+        /* Header Blanco Superior */
+        .header-top { background: var(--blanco); padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E5E7EB; }
+        .logo-area { display: flex; align-items: center; gap: 10px; }
+        .titulo-container { display: flex; flex-direction: column; }
+        .titulo-wiki { font-family: 'PT Sans Narrow', sans-serif; font-size: 24px; color: var(--azul-noche); margin: 0; display: flex; align-items: center; gap: 8px; }
+        .slogan { font-size: 12px; color: #4B5563; margin: 0; }
+        .search-container { display: flex; align-items: center; background: #F3F4F6; border: 1px solid #E5E7EB; padding: 8px 15px; border-radius: 6px; width: 350px; }
+        .search-container input { border: none; background: transparent; margin-left: 10px; width: 100%; outline: none; }
+        .nav-actions { display: flex; align-items: center; gap: 20px; }
+        .action-link { display: flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14px; cursor: pointer; color: var(--azul-noche); text-decoration: none; }
+        .btn-ingresar { background-color: var(--rojo-uvm); color: white; border: none; padding: 8px 16px; border-radius: 4px; display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 600; }
+
+        /* Barra Azul */
+        .nav-bar { background-color: var(--azul-noche); padding: 12px 50px; display: flex; gap: 20px; align-items: center; }
+        .nav-bar a { color: var(--blanco); text-decoration: none; font-family: 'Oxygen', sans-serif; font-size: 13px; display: flex; align-items: center; gap: 6px; }
+
+        /* Cuerpo */
+        .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+        .grid-temas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+        .tarjeta-tema { background: var(--blanco); padding: 25px; border: 1px solid #E5E7EB; border-radius: 8px; }
+        .img-container { height: 160px; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; }
+        .tarjeta-tema h3 { font-family: 'Oxygen', sans-serif; color: var(--azul-noche); margin: 0 0 10px 0; }
+        .tarjeta-tema p { font-size: 13px; color: #6B7280; margin-bottom: 15px; }
+        .ver-tema { color: var(--rojo-uvm); font-weight: bold; font-size: 14px; text-decoration: none; display: flex; justify-content: flex-end; align-items: center; gap: 5px; }
+        
+        /* Footer */
+        .footer { background-color: var(--azul-noche); color: white; padding: 40px 50px; margin-top: 50px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 20px; font-family: 'Roboto', sans-serif; }
+        .footer-logo-box { display: flex; flex-direction: column; gap: 5px; }
+        .logo-titulo-row { display: flex; align-items: center; gap: 10px; font-family: 'PT Sans Narrow', sans-serif; font-size: 20px; }
+        .footer-col h4 { font-family: 'Oxygen', sans-serif; margin-top: 0; margin-bottom: 15px; }
+        .footer-col a { display: block; color: #ccc; text-decoration: none; font-size: 13px; margin-bottom: 8px; }
+        .legal-text { font-size: 12px; color: #ccc; line-height: 1.5; }
+        
+        .btn-top { position: fixed; bottom: 20px; right: 20px; background: var(--rojo-uvm); color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header class="header-top">
+        <div class="logo-area">
+            <img src="https://i.ibb.co/Cpvbkjpx/file-CUsershway7-Desktopmockup-eq1-1-pdf-1.png" alt="Logo de Lynxe Wiki" height="35">
+            <div class="titulo-container">
+                <div class="titulo-wiki">LYNXE WIKI</div>
+                <p class="slogan">Conocimiento que conecta</p>
+            </div>
+        </div>
+        <div class="search-container">
+            <img src="https://i.ibb.co/yBnn1Gcx/search-2731193.png" alt="Icono de búsqueda" height="16">
+            <input type="text" placeholder="Buscar en la wiki...">
+        </div>
+        <div class="nav-actions">
+            <a href="#" class="action-link"><img src="https://i.ibb.co/KcXRN3n9/question-mark.png" alt="Icono de ayuda" height="16"> Ayuda</a>
+            <a href="#" class="action-link"><img src="https://i.ibb.co/gbGkfdFT/people-3171589.png" alt="Icono de comunidad" height="16"> Comunidad</a>
+            <button class="btn-ingresar"><img src="https://i.ibb.co/Fc1q4Cb/profile.png" alt="Icono de perfil" height="16"> Ingresar</button>
+        </div>
+    </header>
+
+    <nav class="nav-bar">
+        <a href="#"><img src="https://i.ibb.co/cck9QN0s/home.png" alt="Icono de inicio" height="16"> Inicio</a>
+        <a href="#">UX</a>
+        <a href="#">Diseño Web</a>
+        <a href="#">Design Thinking</a>
+        <a href="#">DCU</a>
+        <a href="#">Interacción</a>
+        <a href="#">Arquitectura Web</a>
+        <a href="#">Navegación</a>
+        <a href="#">Diseño visual</a>
+    </nav>
+
+    <main class="container">
+        <h1>Diseño de Navegación</h1>
+        <p>Estrategias fundamentales para crear experiencias de usuario claras, intuitivas y eficientes.</p>
+        <section class="grid-temas">
+            <div class="tarjeta-tema"><div class="img-container"><img src="https://i.ibb.co/HpLnkJHz/1.png" alt="Icono de Arquitectura Web" width="150"></div><h3>Arquitectura Web</h3><p>Estructura la información para que sea localizable y lógica.</p><a href="#" class="ver-tema">Ver tema &rarr;</a></div>
+            <div class="tarjeta-tema"><div class="img-container"><img src="https://i.ibb.co/SD9yvj5P/2.png" alt="Icono de Jerarquía Visual" width="150"></div><h3>Jerarquía Visual</h3><p>Cómo guiar el ojo del usuario mediante el tamaño y color.</p><a href="#" class="ver-tema">Ver tema &rarr;</a></div>
+            <div class="tarjeta-tema"><div class="img-container"><img src="https://i.ibb.co/fYF8SV1y/3.png" alt="Icono de Menús Intuitivos" width="150"></div><h3>Menús Intuitivos</h3><p>Buenas prácticas para barras de navegación eficientes.</p><a href="#" class="ver-tema">Ver tema &rarr;</a></div>
+            <div class="tarjeta-tema"><div class="img-container"><img src="https://i.ibb.co/DfV3dk2Z/4.png" alt="Icono de Accesibilidad" width="150"></div><h3>Accesibilidad</h3><p>Diseñando para que todos los usuarios puedan navegar.</p><a href="#" class="ver-tema">Ver tema &rarr;</a></div>
+            <div class="tarjeta-tema"><div class="img-container"><img src="https://i.ibb.co/V0cf3yGm/5.png" alt="Icono de Patrones de Diseño" width="150"></div><h3>Patrones de Diseño</h3><p>Uso de breadcrumbs, footers y buscadores internos.</p><a href="#" class="ver-tema">Ver tema &rarr;</a></div>
+            <div class="tarjeta-tema"><div class="img-container"><img src="https://i.ibb.co/gbRXLCSV/6.png" alt="Icono de Testing de Usuario" width="150"></div><h3>Testing de Usuario</h3><p>Validando que tu navegación sea realmente intuitiva.</p><a href="#" class="ver-tema">Ver tema &rarr;</a></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-logo-box">
+            <div class="logo-titulo-row">
+                <img src="https://i.ibb.co/Cpvbkjpx/file-CUsershway7-Desktopmockup-eq1-1-pdf-1.png" width="35" alt="Logo Libro Rojo">
+                <span>LYNXE WIKI</span>
+            </div>
+            <span style="font-size: 12px; margin-bottom: 10px;">Conocimiento que conecta</span>
+            <a href="https://ibb.co/JjVdTLVM">
+                <img src="https://i.ibb.co/m5kBKskM/file-CUsershway7-Desktopmockup-eq1-1-pdf-1.png" alt="Iconos de redes sociales" border="0" width="100">
+            </a>
+        </div>
+        <div class="footer-col">
+            <h4>Navegación</h4>
+            <a href="#">Inicio</a>
+            <a href="#">Categorías</a>
+        </div>
+        <div class="footer-col">
+            <h4>Recursos</h4>
+            <a href="#">Glosario</a>
+            <a href="#">Artículos</a>
+            <a href="#">Guías</a>
+            <a href="#">Comunidad</a>
+        </div>
+        <div class="footer-col">
+            <h4>Legal</h4>
+            <p class="legal-text">© 2026 LynxE Wiki. Todos los derechos reservados.<br>Política de privacidad<br>Términos de uso</p>
+        </div>
+    </footer>
+
+    <a href="#" class="btn-top">Volver arriba</a>
+</body>
+</html>
